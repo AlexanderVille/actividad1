@@ -1,0 +1,18 @@
+﻿@page "/Representante"
+@inject NavigationManager navigationManager
+
+<h3>Registro de Representante de Ventas</h3>
+
+<p>En esta sección podrás registrar un nuevo representante de ventas en el sistema.</p>
+
+<button class="btn btn-primary" @onclick="Navegar">
+    Ir al Formulario de Registro
+</button>
+
+@code {
+    private void Navegar()
+    {
+        // Navegar a la página del formulario de registro de representantes
+        navigationManager.NavigateTo("/FormRepresentante");
+    }
+}
